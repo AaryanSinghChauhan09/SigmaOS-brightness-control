@@ -1,6 +1,6 @@
 ---
 name: sigmaos-brightness-control-maintenance
-description: Maintain SigmaOS-brightness-control (system): GitHub description is a placeholder; component scope remains unclassified.
+description: "Maintain SigmaOS-brightness-control (system): GitHub description is a placeholder; component scope remains unclassified."
 ---
 
 # SigmaOS-brightness-control Maintenance & Parity Skill
