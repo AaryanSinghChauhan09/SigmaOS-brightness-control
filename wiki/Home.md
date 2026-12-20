@@ -1,6 +1,6 @@
 # SigmaOS-brightness-control
 
-GitHub description is a placeholder; component scope remains unclassified.
+Display brightness control for SigmaOS — keyed brightness levels with persistent store and OSD-style reporting.
 
 ## Overview
 
