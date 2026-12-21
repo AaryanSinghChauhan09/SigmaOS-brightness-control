@@ -7,7 +7,7 @@ description = "Display brightness control via sysfs backlight"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["sigmaos-brightness-control"]
 depends_on = []
 
 [maturity]
