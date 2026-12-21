@@ -3,7 +3,7 @@ name = "SigmaOS-brightness-control"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "brightness control — SigmaOS component"
+description = "Display brightness control via sysfs backlight"
 upstream = []
 
 [contract]

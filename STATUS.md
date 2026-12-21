@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Display brightness control for SigmaOS — keyed brightness levels with persistent store and OSD-style reporting.
+- **Description:** Display brightness control via sysfs backlight
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-brightness-control` · Version `0.1.0` · Kind `system_tool` · Category `System Utilities`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
