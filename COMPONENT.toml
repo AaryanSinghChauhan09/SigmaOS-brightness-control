@@ -3,7 +3,7 @@ name = "SigmaOS-brightness-control"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "GitHub description is a placeholder; component scope remains unclassified."
+description = "brightness control — SigmaOS component"
 upstream = []
 
 [contract]

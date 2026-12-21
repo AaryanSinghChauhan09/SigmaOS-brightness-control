@@ -1,6 +1,6 @@
 # SigmaOS-brightness-control
 
-- **Description:** GitHub description is a placeholder; component scope remains unclassified.
+- **Description:** brightness control — SigmaOS component
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~318 non-empty LOC
 - **Tests:** `tests/` present
