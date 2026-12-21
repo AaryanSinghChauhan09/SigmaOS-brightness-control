@@ -6,6 +6,12 @@
 - **Tests:** `tests/` present
 - **Provides:** `component`
 
+## Status
+
+**consolidated** — consolidated into `SigmaOS-brightnessctl`
+
+Generated scaffold stub (Registry placeholder); working implementation already exists in SigmaOS-brightnessctl. Repo archived (reversible via unarchive).
+
 ## CLI
 
 ```
