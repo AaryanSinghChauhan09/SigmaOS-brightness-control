@@ -1,6 +1,6 @@
 # SigmaOS-brightness-control
 
-- **Description:** brightness control — SigmaOS component
+- **Description:** Display brightness control via sysfs backlight
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~318 non-empty LOC
 - **Tests:** `tests/` present
