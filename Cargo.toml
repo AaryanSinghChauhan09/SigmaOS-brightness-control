@@ -3,7 +3,7 @@ name = "sigmaos_brightness_control"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS brightness-control component SigmaOS-native component"
+description = "Display brightness control via sysfs backlight"
 
 [lib]
 name = "sigmaos_brightness_control"
