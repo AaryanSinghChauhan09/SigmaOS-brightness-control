@@ -4,7 +4,7 @@ Display brightness control via sysfs backlight
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-brightness-control`
 - **Maturity:** Implemented
 - **Language:** rust
 
